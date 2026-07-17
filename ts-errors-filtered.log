@@ -1,0 +1,29 @@
+﻿
+scripts/refactor_theme.js(8,26): error TS2304: Cannot find name '__dirname'.
+src/app/explore.tsx(37,15): error TS2304: Cannot find name 'styles'.
+src/app/explore.tsx(39,31): error TS2304: Cannot find name 'styles'.
+src/app/explore.tsx(40,26): error TS2304: Cannot find name 'styles'.
+src/app/explore.tsx(41,28): error TS2304: Cannot find name 'styles'.
+src/app/explore.tsx(43,30): error TS2304: Cannot find name 'styles'.
+src/app/explore.tsx(48,59): error TS2304: Cannot find name 'styles'.
+src/app/explore.tsx(49,59): error TS2304: Cannot find name 'styles'.
+src/app/explore.tsx(61,28): error TS2304: Cannot find name 'styles'.
+src/app/explore.tsx(77,57): error TS2304: Cannot find name 'styles'.
+src/app/explore.tsx(85,24): error TS2304: Cannot find name 'styles'.
+src/app/explore.tsx(96,78): error TS2304: Cannot find name 'styles'.
+src/components/app-tabs.web.tsx(38,62): error TS2304: Cannot find name 'styles'.
+src/components/app-tabs.web.tsx(41,16): error TS2304: Cannot find name 'styles'.
+src/components/app-tabs.web.tsx(55,29): error TS2304: Cannot find name 'styles'.
+src/components/app-tabs.web.tsx(56,51): error TS2304: Cannot find name 'styles'.
+src/components/app-tabs.web.tsx(57,45): error TS2304: Cannot find name 'styles'.
+src/components/app-tabs.web.tsx(64,29): error TS2304: Cannot find name 'styles'.
+src/components/onboarding/AccentCard.js(9,12): error TS2304: Cannot find name 'colors'.
+src/components/onboarding/AccentCard.js(10,11): error TS2304: Cannot find name 'colors'.
+src/components/onboarding/OnboardingIllustration.js(12,12): error TS2304: Cannot find name 'colors'.
+src/components/ui/GradientCard.js(13,19): error TS2304: Cannot find name 'styles'.
+src/components/ui/GradientCard.js(13,48): error TS2304: Cannot find name 'styles'.
+src/components/ui/GradientCard.js(18,17): error TS2304: Cannot find name 'styles'.
+src/components/ui/ProgressCard.js(11,21): error TS2304: Cannot find name 'colors'.
+src/components/ui/ProgressCard.js(11,37): error TS2304: Cannot find name 'colors'.
+
+

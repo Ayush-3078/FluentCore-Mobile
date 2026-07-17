@@ -4,8 +4,8 @@ import {
   TabTrigger,
   TabSlot,
   TabTriggerSlotProps,
-  TabListProps,
-} from 'expo-router/ui';
+  TabListProps } from
+'expo-router/ui';
 import { SymbolView } from 'expo-symbols';
 import { Pressable, useColorScheme, View, StyleSheet } from 'react-native';
 
@@ -29,8 +29,8 @@ export default function AppTabs() {
           </TabTrigger>
         </CustomTabList>
       </TabList>
-    </Tabs>
-  );
+    </Tabs>);
+
 }
 
 export function TabButton({ children, isFocused, ...props }: TabTriggerSlotProps) {
@@ -43,8 +43,8 @@ export function TabButton({ children, isFocused, ...props }: TabTriggerSlotProps
           {children}
         </ThemedText>
       </ThemedView>
-    </Pressable>
-  );
+    </Pressable>);
+
 }
 
 export function CustomTabList(props: TabListProps) {
@@ -66,13 +66,13 @@ export function CustomTabList(props: TabListProps) {
             <SymbolView
               tintColor={colors.text}
               name={{ ios: 'arrow.up.right.square', web: 'link' }}
-              size={12}
-            />
+              size={12} />
+            
           </Pressable>
         </ExternalLink>
       </ThemedView>
-    </View>
-  );
+    </View>);
+
 }
 
 const styles = StyleSheet.create({
@@ -82,7 +82,7 @@ const styles = StyleSheet.create({
     padding: Spacing.three,
     justifyContent: 'center',
     alignItems: 'center',
-    flexDirection: 'row',
+    flexDirection: 'row'
   },
   innerContainer: {
     paddingVertical: Spacing.two,
@@ -92,24 +92,24 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     flexGrow: 1,
     gap: Spacing.two,
-    maxWidth: MaxContentWidth,
+    maxWidth: MaxContentWidth
   },
   brandText: {
-    marginRight: 'auto',
+    marginRight: 'auto'
   },
   pressed: {
-    opacity: 0.7,
+    opacity: 0.7
   },
   tabButtonView: {
     paddingVertical: Spacing.one,
     paddingHorizontal: Spacing.three,
-    borderRadius: Spacing.three,
+    borderRadius: Spacing.three
   },
   externalPressable: {
     flexDirection: 'row',
     justifyContent: 'center',
     alignItems: 'center',
     gap: Spacing.one,
-    marginLeft: Spacing.three,
-  },
+    marginLeft: Spacing.three
+  }
 });
